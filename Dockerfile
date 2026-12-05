@@ -1,0 +1,5 @@
+FROM docker.io/sharelatex/sharelatex:6.3.2@sha256:ada39211c54a1e748065834ec44d3a49094cc475c28d8b803a251901592a94b2
+
+RUN tlmgr update --self --all \
+    && tlmgr install scheme-full \
+    && tlmgr path add
